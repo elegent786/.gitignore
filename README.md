@@ -12,7 +12,7 @@ A Jupyter notebook for predicting **age and gender** from facial data, with an e
 ## Usage
 
 ```bash
-jupyter notebook age-and-gender-prediction-with-emotiona.ipynb
+jupyter notebook age-gender-emotion-prediction.ipynb
 ```
 
 ## License
